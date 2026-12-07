@@ -11,11 +11,21 @@ pub struct IptvPlayer {
 }
 
 impl IptvPlayer {
-    pub fn new() -> Self { Self { channels: Vec::new() } }
-    pub fn add_channel(&mut self, name: &str, url: &str, cat: &str) {
-        self.channels.push(ChannelItem { name: name.into(), stream_url: url.into(), category: cat.into() });
+    pub fn new() -> Self {
+        Self {
+            channels: Vec::new(),
+        }
     }
-    pub fn channel_count(&self) -> usize { self.channels.len() }
+    pub fn add_channel(&mut self, name: &str, url: &str, cat: &str) {
+        self.channels.push(ChannelItem {
+            name: name.into(),
+            stream_url: url.into(),
+            category: cat.into(),
+        });
+    }
+    pub fn channel_count(&self) -> usize {
+        self.channels.len()
+    }
 }
 
 #[cfg(test)]
