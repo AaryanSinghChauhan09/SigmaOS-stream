@@ -4,3 +4,9 @@ tier = 4
 description = "IPTV / m3u stream player"
 contracts = ['iptv-stream-player', 'm3u-playlist-parser', 'channel-guide']
 upstream_inspirations = ['https://github.com/linuxmint/hypnotix']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-player"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-player (working implementation); repo archived (reversible via unarchive)."
