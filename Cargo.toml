@@ -6,3 +6,7 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS stream component"
 
 [dependencies]
+
+[[bin]]
+name = "sigmaos-stream"
+path = "src/main.rs"
