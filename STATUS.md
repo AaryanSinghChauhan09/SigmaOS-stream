@@ -11,10 +11,10 @@
 - **Test Evidence:** Not recorded in COMPONENT.toml
 - **Next Milestone:** Not recorded in COMPONENT.toml
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
-- **Codebase Footprint:** 2 source file(s), 113 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
+- **Codebase Footprint:** 3 source file(s), 351 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Missing `#![forbid(unsafe_code)]`
 - **CI Workflows:** `ci.yml`, `component-ci.yml`
-- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-stream.git` · Last Commit: `2711439 (2026-12-07) consolidate: stub folded into SigmaOS-player` · Dirty Paths: 1
+- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-stream.git` · Last Commit: `2711439 (2026-12-07) consolidate: stub folded into SigmaOS-player` · Dirty Paths: 5
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
@@ -49,3 +49,16 @@ Architectural and reliability patterns inspired by mature open-source components
 - Separate privileged socket/netlink binding from unprivileged protocol parsing.
 - Use zero-copy slices/iterators where practical and avoid blocking async/event-loop threads.
 - Test malformed packets, partial reads, connection resets, and TLS/auth failure paths deterministically.
+
+## 4. Future Development Plan (Open-Source Inspired Roadmap)
+
+### 4.1 Immediate Actions (Stabilize & Verify)
+
+- [ ] Add `#![forbid(unsafe_code)]` to the crate root and verify `cargo clippy -- -D warnings` passes.
+- [ ] Replace `$comp` template placeholders in `wiki/` and sync to the SigmaOS GitHub Wiki.
+
+### 4.2 Architecture & Feature Roadmap (Networking, VPN, Firewall, DNS & Protocols)
+
+1. Harden protocol state machines with strict framing bounds, backpressure, and privilege-separated packet parsing (WireGuard/OpenSSH pattern).
+2. Add fuzzing/property-based tests for malformed wire frames, partial reads, and TLS/key-rotation edge cases.
+3. Integrate telemetry hooks and automated nftables/firewall policy verification.
