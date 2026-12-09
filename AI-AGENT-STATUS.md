@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-stream
 - **Description:** IPTV / m3u stream player
-- **Implementation:** Rust crate — 1 source file(s), ~43 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~290 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** consolidate: stub folded into SigmaOS-player (25 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: Inspired by 
 
 Fleet-wide rules (apply to every change in this repo):
 
