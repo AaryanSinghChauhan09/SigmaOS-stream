@@ -1,6 +1,6 @@
 ---
 name: sigmaos-stream-maintenance
-description: Maintain SigmaOS-stream (system): IPTV / m3u stream player
+description: "Maintain SigmaOS-stream (system): IPTV / m3u stream player"
 ---
 
 # SigmaOS-stream Maintenance & Parity Skill
