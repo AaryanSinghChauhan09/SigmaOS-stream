@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~290 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-player`
+
+Thin scaffold/placeholder consolidated into SigmaOS-player (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
