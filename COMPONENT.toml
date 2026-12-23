@@ -5,7 +5,7 @@ description = "IPTV / m3u stream player"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['iptv-stream-player', 'm3u-playlist-parser', 'channel-guide']
-upstream_inspirations = ['https://github.com/linuxmint/hypnotix']
+upstream = ["https://github.com/linuxmint/hypnotix"]
 
 [consolidation]
 status = "consolidated"
